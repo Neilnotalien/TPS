@@ -1,2 +1,2 @@
 # Test-Powershell-Script
-Test powershell script for college project
+Literally just a test powershell script for college project
